@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///D:/tirta%20gambir/water-supply-frontend-v4/app/page.tsx"],"sourcesContent":["import { redirect } from \"next/navigation\";\nexport default function Home() { redirect(\"/dashboard\"); }\n"],"names":["Home"],"mappings":";;;;AAAA;AAAA;;AACe,SAASA;IAAS,IAAA,iMAAQ,EAAC;AAAe"}}]
-}
